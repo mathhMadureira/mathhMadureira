@@ -1,7 +1,5 @@
 ![Alberto Matheus Madureira](assets/banner.png)
 
-# Alberto Matheus Madureira
-
 Técnico de TI em Belém/PA. Trabalhei quase 6 anos com suporte, redes, Zabbix e pfSense, e hoje passo a maior parte do tempo escrevendo Python para agentes de IA. Curso Ciência da Computação na Estácio.
 
 ## Projetos
