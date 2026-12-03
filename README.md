@@ -1,16 +1,30 @@
 ![Alberto Matheus Madureira](assets/banner.png)
 
-## Sobre mim
+## Oi, eu sou o Alberto! 👋
 
-Sou o Alberto, tenho 29 anos e moro em Belém, no Pará.
+Sou técnico de TI aqui de Belém do Pará e sou apaixonado por entender como as coisas funcionam por dentro (e por que elas quebram rs). Comecei no atendimento ao público, passei quase 6 anos cuidando da TI de uma organização social e hoje estou mergulhando no mundo da inteligência artificial.
 
-Comecei trabalhando com atendimento ao público, como atendente e operador de caixa. Depois entrei na Organização Social Pará2000, onde passei quase seis anos como técnico de TI. Lá eu era a pessoa que resolvia o que envolvia tecnologia: atendimento aos usuários, presencial e remoto, manutenção dos computadores, rede, firewall com pfSense, monitoramento com Zabbix, os sites da instituição em WordPress e também análise de dados e auditoria dos equipamentos.
+- 🔭 Atualmente estou construindo o **[Orka](https://github.com/mathhMadureira/orka)**, uma ferramenta que protege agentes de IA
+- 🌱 Estou aprendendo **Linux, redes, cibersegurança e IA** (Cisco e Oracle)
+- 🎓 Curso **Ciência da Computação** na Estácio e em 2027 começo o **Técnico em Administração** no IFPA
+- 💼 Tenho experiência com suporte técnico, redes, pfSense, Zabbix e WordPress
+- 🎯 Meu objetivo é trabalhar com **engenharia de IA e segurança**
+- 📫 Fale comigo: **matteusmadureira010197@gmail.com**
 
-Foi resolvendo chamado que eu aprendi a gostar de entender por que as coisas quebram. Hoje curso Ciência da Computação na Estácio e, em janeiro de 2027, começo o Técnico em Administração pelo IFPA. Nos projetos, uso Python para construir ferramentas com agentes de IA, sempre com a mesma preocupação de quem trabalhou com suporte: antes de deixar um sistema agir sozinho, quero saber como ele falha e como pará-lo.
+## 🛠️ Tecnologias
 
-Meu objetivo é trabalhar com engenharia de IA e segurança. Estou aberto a vagas de suporte, infraestrutura, NOC e SOC, presenciais em Belém ou remotas.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,linux,git,github,windows,wordpress&theme=dark" alt="Tecnologias" />
+</p>
 
-## Projetos
+## 📊 Estatísticas
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mathhMadureira&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathhMadureira&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+</p>
+
+## 🚀 Projetos
 
 ### [orka](https://github.com/mathhMadureira/orka)
 
@@ -24,9 +38,7 @@ Com um decorator (`@orka.guard`), cada chamada do agente passa por uma sequênci
 - **Aprovação humana:** ações de alto risco ficam esperando alguém aprovar.
 - **Registro:** tudo vai para um log encadeado com SHA-256, então dá para provar que nada foi alterado depois.
 
-Um painel mostra em tempo real cada execução e quanto dinheiro foi economizado com os loops e gastos que o Orka barrou.
-
-Os SDKs em Python e TypeScript são abertos (licença MIT) e funcionam com LangChain, CrewAI, AutoGen, OpenAI e MCP. O pacote Python está no PyPI:
+Um painel mostra em tempo real cada execução e quanto dinheiro foi economizado com os loops e gastos que o Orka barrou. Os SDKs em Python e TypeScript são abertos (licença MIT) e funcionam com LangChain, CrewAI, AutoGen, OpenAI e MCP.
 
 ```bash
 pip install orkaia
@@ -45,20 +57,13 @@ O que eu quis evitar aqui foi me enganar com os próprios resultados. Por isso:
 - Todo sinal é comparado com um controle sorteado. Se não ganhar do controle, não vale.
 - O backtest é tratado como otimista e nunca libera dinheiro. Só o resultado ao vivo conta.
 
-O sistema é só de leitura, sem chave de corretora. Tem um robô para a Binance que roda simulado, com stop diário e um arquivo que para tudo na hora. Também testo compras de diretores registradas na SEC e a previsão da direção do BTC em 1, 5 e 15 minutos, cada teste com suas próprias regras.
+O projeto cresceu para uma mesa de robôs de day trade que roda na nuvem pelo GitHub Actions, com carteiras de teste e um modelo em LightGBM, sempre seguindo o mesmo princípio: nada entra na mesa sem pré-registro e teste.
 
-Python, SQLite, systemd e um painel web próprio.
+## 📜 Certificações
 
-## Ferramentas
+Anthropic (AI Fluency) · Cisco (Networking Basics e Introdução à Cibersegurança) · IBM (AI Fundamentals) · Coursera (Generative AI for Security) · freeCodeCamp (Python) · CS50 de Harvard (Fundação Estudar)
 
-Python · TypeScript · Linux · Git · Redes (TCP/IP, DNS, DHCP) · pfSense · Zabbix · WordPress · Windows
+## 🤝 Vamos nos conectar?
 
-## Estudando agora
-
-Linux e redes pela Cisco Networking Academy e a trilha de IA da Oracle (OCI AI Foundations).
-
-Certificações: Anthropic (AI Fluency), Cisco (Networking Basics e Introdução à Cibersegurança), IBM (AI Fundamentals), Coursera (Generative AI for Security), freeCodeCamp (Python) e CS50 de Harvard pela Fundação Estudar.
-
-## Contato
-
-matteusmadureira010197@gmail.com · [LinkedIn](https://www.linkedin.com/in/alberto-matheus-168b6a174)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alberto-matheus-168b6a174)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matteusmadureira010197@gmail.com)
